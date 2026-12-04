@@ -45,7 +45,7 @@ fi
 
 # vimのswpファイル置き場
 if [ ! -d $HOME/.vim/swp ]; then
-	mkdir $HOME/.vim/swp
+	mkdir -p $HOME/.vim/swp
 fi
 
 # for dotfiles
